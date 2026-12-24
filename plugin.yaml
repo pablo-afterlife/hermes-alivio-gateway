@@ -1,0 +1,11 @@
+name: alivio-gateway
+version: 1.0.0
+description: "Remendos locais contra travadas do gateway no Windows (caminho resolvido a cada log, identify lento, rajada de aviso do asyncio). Cada remendo confere a impressão digital da função original e se desliga sozinho se o Hermes mudar."
+author: local
+kind: standalone
+manifest_version: 1
+provides_tools: []
+provides_hooks: []
+capabilities: []
+requires_env: []
+python_dependencies: []

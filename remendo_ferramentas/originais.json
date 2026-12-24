@@ -1,0 +1,16 @@
+{
+  "versao_do_hermes": "2026.8563.939.0",
+  "originais": {
+    "terminal_backends/environment_session_env.py": "a16a94f3e30524a8a9c80766fba6a52cd388926c22e6da5c6ebffd147f4656a0",
+    "terminal_backends/environment.py": "1d6a65de1f4210cb6815f81ce4b10092620a8e12559b536fad166decec145960",
+    "terminal_backends/environment_output.py": "02639c84940241c59309a1e6c74b6a74744085d06f83f622c8d3bf0f92cef3c9",
+    "terminal_backends/local.py": "5e3a015e43270dc2277b439e8b9669589d1efc1b9ec7e97b30463730a8c26c3c",
+    "tools/builtin/files/models.py": "3f9322565382b2c270eb9a2188342fb93f5533d89770e1b965f6aa4a5f15cba2",
+    "tools/builtin/files/native.py": "70a99f1bbb2b0a9a46901153aca54322ba4bd8b60c6f75c738e2866915b9a03f",
+    "tools/builtin/files/search.py": "8a866e652b1754c45d62292b3ba2536a7f209b5c10ae41654fa3c1c8c14f609e",
+    "tools/builtin/files/operations.py": "a417e3959c9f81b2be7bff49cd14ff10aaddc0759b5ed156541fcdd0526840fb"
+  },
+  "novos": [
+    "tools/builtin/files/windows_edit.py"
+  ]
+}
